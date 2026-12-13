@@ -50,10 +50,10 @@ const GAME = {
     "Keyboard and mouse (and touch) controls, pause, restart, day summary",
   ],
   screenshots: [
-    "screenshots/01-title-lagoon.png",
-    "screenshots/02-hooked-tension.png",
-    "screenshots/03-catch-and-log.png",
-    "screenshots/04-harbour-shop.png",
+    "screenshots/01-title-lagoon.jpg",
+    "screenshots/02-hooked-tension.jpg",
+    "screenshots/03-catch-and-log.jpg",
+    "screenshots/04-harbour-shop.jpg",
   ],
 };
 

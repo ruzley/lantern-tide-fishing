@@ -6,7 +6,7 @@
 
 Lantern Tide — Sunset Lagoon Fishing: a complete, original fishing game that plays offline in a desktop browser from its own files. Cast across three depth zones, hook on the bite flash, reel against a pulling fish while keeping line tension in the green, sell 12 species of fish, finish quests, and upgrade your rod, reel, bait and lantern in the harbour shop before the 4-minute day burns down.
 
-![Lantern Tide title lagoon](screenshots/01-title-lagoon.png)
+![Lantern Tide title lagoon](screenshots/01-title-lagoon.jpg)
 
 ## Run it
 
@@ -26,9 +26,9 @@ node main.ts   # writes the judging dossier + screenshots to out/
 - Press **`B`** for the **harbour shop**: Bamboo Rod, Brass Reel, Glow Bait and Storm Lantern, five levels each.
 - `P`/`Esc` pauses, `M` toggles sound, `R` restarts. When the day timer ends you get the full day's-worth summary and a best score.
 
-![Hooked — tension reeling](screenshots/02-hooked-tension.png)
-![Catch card and harbour log](screenshots/03-catch-and-log.png)
-![Harbour shop](screenshots/04-harbour-shop.png)
+![Hooked — tension reeling](screenshots/02-hooked-tension.jpg)
+![Catch card and harbour log](screenshots/03-catch-and-log.jpg)
+![Harbour shop](screenshots/04-harbour-shop.jpg)
 
 ## What's inside
 
